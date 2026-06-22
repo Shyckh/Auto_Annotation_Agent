@@ -1,0 +1,7 @@
+ultralytics
+opencv-python
+lxml
+numpy
+pillow
+label-studio
+psycopg2-binary
